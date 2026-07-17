@@ -1,52 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Contact — Jonathan Thomas</title>
-  <link rel="stylesheet" href="assets/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Jonathan Thomas</title>
+  <meta name="description" content="Contact Jonathan Thomas by email and find his GitHub, LinkedIn, and resume.">
+  <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html" aria-label="Home">
-      <span class="dot"></span>
-      <span>Jonathan Thomas</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a data-path="/" href="index.html">Home</a>
-      <a data-path="/about" href="about.html">About</a>
-      <a data-path="/resume" href="resume/index.html">Resume</a>
-      <a data-path="/contact" href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="site-name" href="index.html">Jonathan Thomas</a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume/index.html">Resume</a>
+        <a aria-current="page" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main class="page">
-  <div class="container">
-    <h2>Contact</h2>
-    <p class="lead">Click any method below.</p>
-    <div class="grid two">
-      <div class="item">
-        <h3>Email</h3>
-        <p class="meta"><a href="mailto:j2ampn@stanford.edu">j2ampn@stanford.edu</a></p>
+  <main id="main">
+    <section class="container contact-layout" aria-labelledby="contact-title">
+      <div>
+        <h1 id="contact-title">Want to talk?</h1>
+        <p>Email is the best way to reach me.</p>
+        <a class="button button-primary" href="mailto:j2ampn@stanford.edu">Email Jonathan</a>
       </div>
-      <div class="item">
-        <h3>Links</h3>
-        <div class="small-links">
-          <a id="contact-linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
-          <a id="contact-github" href="#" target="_blank" rel="noopener">GitHub</a>
-        </div>
+
+      <nav class="contact-links" aria-label="Other ways to connect">
+        <a href="https://github.com/jsonjj" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jonathan-thomas-485b0820a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/Jonathan_Thomas_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        <a href="assets/Jonathan_Thomas_Resume.pdf" download>Download resume</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-small">
+        <span>Jonathan Thomas</span>
+        <span>© 2026</span>
       </div>
     </div>
-  </div>
-</main>
+  </footer>
 
-<div class="back-to-top" aria-label="Back to top">
-  <button class="btn" id="backToTopBtn" type="button">Back to top ↑</button>
-</div>
-
-<script src="assets/site.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 </html>

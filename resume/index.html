@@ -1,241 +1,270 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Resume — Jonathan Thomas</title>
-  <link rel="stylesheet" href="../assets/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Jonathan Thomas</title>
+  <meta name="description" content="Jonathan Thomas's education, projects, engineering experience, employment, and technical skills.">
+  <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="../index.html" aria-label="Home">
-      <span class="dot"></span>
-      <span>Jonathan Thomas</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a data-path="/" href="../index.html">Home</a>
-      <a data-path="/about" href="../about.html">About</a>
-      <a data-path="/resume" href="../resume/index.html">Resume</a>
-      <a data-path="/contact" href="../contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="site-name" href="../index.html">Jonathan Thomas</a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a aria-current="page" href="../resume/index.html">Resume</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<main class="page" id="resumeTop">
-  <div class="container">
-    <div class="section-title">
-      <div>
-        <div class="kicker">Resume</div>
-        <h2 style="margin-top:6px;">Resume</h2>
+  <main id="main">
+    <section class="container page-hero resume-hero">
+      <div class="page-title">
+        <h1>Resume</h1>
+        <p>Computer science, learning technology, AI, and interactive systems.</p>
       </div>
-      <div class="small-links">
-        <a href="../assets/Jonathan_Thomas_Resume.pdf" target="_blank" rel="noopener">View PDF</a>
-        <a href="../assets/Jonathan_Thomas_Resume.pdf" download>Download PDF</a>
+      <div class="actions">
+        <a class="button button-secondary" href="../assets/Jonathan_Thomas_Resume.pdf" target="_blank" rel="noopener">View PDF</a>
+        <a class="button button-primary" href="../assets/Jonathan_Thomas_Resume.pdf" download>Download PDF</a>
+      </div>
+    </section>
+
+    <div class="container resume-shell">
+      <nav class="resume-toc" aria-label="Resume sections">
+        <strong>On this page</strong>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#employment">Employment</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Technical skills</a>
+      </nav>
+
+      <div class="resume-content">
+        <section class="resume-section" id="education" aria-labelledby="education-title">
+          <h2 id="education-title">Education</h2>
+
+          <article class="resume-entry">
+            <div class="resume-date">2025-present</div>
+            <div>
+              <h3>Stanford University</h3>
+              <p><strong>B.S. Computer Science</strong> / Expected June 2029 / GPA: 3.99</p>
+              <p>Relevant coursework: CS106B Programming Abstractions, CS103 Mathematical Foundations of Computing, SYMSYS1 Minds and Machines, MATH21 Calculus, CS107 Computer Organization and Systems.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2021-2025</div>
+            <div>
+              <h3>Santa Clara High School</h3>
+              <p>Santa Clara, California</p>
+              <p>Seal of Biliteracy Achievement: Spanish.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="resume-section" id="projects" aria-labelledby="projects-resume-title">
+          <h2 id="projects-resume-title">Projects</h2>
+
+          <article class="resume-entry">
+            <div class="resume-date">2026</div>
+            <div>
+              <h3><a href="https://github.com/jsonjj/diagnostic-distractor-slm" target="_blank" rel="noopener">Diagnostic Distractor SLM</a></h3>
+              <p>Built and evaluated a Qwen-based small language model that generates misconception-linked middle-school math distractors, published v7.1 on Hugging Face, and integrated its verified learning workflow into an original Unity game prototype.</p>
+              <p class="tech-list">Python / Unity 6 / Qwen3-4B / QLoRA / Unsloth / Hugging Face</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2026</div>
+            <div>
+              <h3><a href="https://github.com/jsonjj/logic-locker-learning" target="_blank" rel="noopener">Logic Locker Learning</a></h3>
+              <p>Started as seven hand-authored detective lessons with saved progress and authentication. Expanded into a React and Three.js learning game with a 3D campaign, multiplayer, progression, and guarded AI prompt rewrites that preserve answer logic.</p>
+              <p class="tech-list">React / Three.js / TypeScript / Firebase</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2023</div>
+            <div>
+              <h3><a href="https://github.com/jsonjj/-Users-jonat-Games-jj_clue-.git-" target="_blank" rel="noopener">Clue Game</a></h3>
+              <p>Developed a solver for the board game Clue that tracks revealed cards, eliminates possibilities, and accelerates deduction of the winning combination, with a prototype online version supporting multiplayer gameplay through a local server.</p>
+              <p class="tech-list">JavaScript / HTML / Shell</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2023</div>
+            <div>
+              <h3><a href="https://github.com/JayTeeSF/foosball_learner" target="_blank" rel="noopener">Foosball Robot</a></h3>
+              <p>Built a foosball-playing robot capable of controlling one side of the table for player-versus-computer matches using motors and a Raspberry Pi.</p>
+              <p class="tech-list">Raspberry Pi / JavaScript / HTML / Shell</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2023</div>
+            <div>
+              <h3><a href="https://github.com/JayTeeSF/one_night" target="_blank" rel="noopener">One Night</a></h3>
+              <p>Created an online multiplayer adaptation of One Night Ultimate Werewolf. The prototype remained incomplete after challenges with asynchronous device behavior and consistent game state across players.</p>
+              <p class="tech-list">JavaScript / HTML / CSS</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="resume-section" id="employment" aria-labelledby="employment-title">
+          <h2 id="employment-title">Employment</h2>
+
+          <article class="resume-entry">
+            <div class="resume-date">Summer 2026</div>
+            <div>
+              <h3><a href="https://alphaaiengineering.com/" target="_blank" rel="noopener">Artificial Intelligence Engineering Intern</a></h3>
+              <p><strong>Alpha AI Engineering</strong></p>
+              <p>Collaborated with learning scientists and AI engineers to develop educational applications, train a specialized small language model, and build adaptive tools for MCAT and sixth-grade mathematics instruction.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2025-present</div>
+            <div>
+              <h3><a href="https://forum.stanford.edu/" target="_blank" rel="noopener">Student Ambassador</a></h3>
+              <p><strong>Stanford Computer Forum</strong></p>
+              <p>Coordinate campus recruiting events with technology companies, manage logistics, collaborate with industry representatives, and support professional engagement between students and employers.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">Summer 2025</div>
+            <div>
+              <h3><a href="https://www.bayclubs.com/" target="_blank" rel="noopener">Summer Camp Counselor</a></h3>
+              <p><strong>The Bay Clubs Company, LLC</strong></p>
+              <p>Led groups of children through sports, games, and educational activities while maintaining a safe and inclusive environment.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2022-2025</div>
+            <div>
+              <h3><a href="https://www.ussoccer.com/refereeing" target="_blank" rel="noopener">Soccer Referee</a></h3>
+              <p><strong>U.S. Soccer Referee Federation</strong></p>
+              <p>Managed games, enforced rules, protected player safety, resolved conflicts, and communicated with coaches and athletes.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="resume-section" id="experience" aria-labelledby="experience-resume-title">
+          <h2 id="experience-resume-title">Experience</h2>
+
+          <article class="resume-entry">
+            <div class="resume-date">Spring 2026</div>
+            <div>
+              <h3><a href="https://stanfordssr.org/" target="_blank" rel="noopener">Stanford Student Robotics, Combat Robotics</a></h3>
+              <p>Design and build battle robots in a small team for intercollegiate competitions through prototyping, modeling, testing, and performance optimization.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">Spring 2026</div>
+            <div>
+              <h3><a href="https://cs.stanford.edu/group/acm/slpc/" target="_blank" rel="noopener">Stanford Local Programming Contest</a></h3>
+              <p>Competed in a fast-paced algorithmic contest and placed 17/33 teams.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2014</div>
+            <div>
+              <h3><a href="https://pll.harvard.edu/course/cs50-introduction-computer-science" target="_blank" rel="noopener">Harvard CS-50</a></h3>
+              <p>Completed Harvard University's introduction to computer science and algorithmic problem solving.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">Summer 2024</div>
+            <div>
+              <h3><a href="https://www.envisionexperience.com/explore-our-programs/national-youth-leadership-forum-engineering-and-technology" target="_blank" rel="noopener">NYLF Engineering</a></h3>
+              <p>Explored engineering principles, design thinking, UN Sustainable Development Goals, and multiple engineering fields.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">Summer 2023</div>
+            <div>
+              <h3><a href="https://med.stanford.edu/psychiatry/special-initiatives/CNIX.html" target="_blank" rel="noopener">Stanford Clinical Neuroscience Immersion Experience, CNI-X</a></h3>
+              <p>Explored current neuroscience and brain-related research conducted by Stanford faculty in Psychiatry and Behavioral Sciences.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">Summer 2022</div>
+            <div>
+              <h3>Amazon Open Innovation, Lab126</h3>
+              <p>Collaborated with Amazon engineers on product development and generated original product ideas.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">Summer 2021</div>
+            <div>
+              <h3><a href="http://intrologic.stanford.edu/studentcamps/logicinstitute.html" target="_blank" rel="noopener">Logic For All, Stanford Introduction to Logic</a></h3>
+              <p>One of 24 students nationwide selected for a virtual camp designed by Stanford computer science faculty.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2019-2025</div>
+            <div>
+              <h3><a href="https://www.linkedin.com/company/49ers-stem-leadership-institute/" target="_blank" rel="noopener">49ers STEM Leadership Institute</a></h3>
+              <p>Selected as one of 60 students district-wide for 300+ hours of annual STEM learning. Earned the Synopsys Bob Zeidman Award, advanced to Broadcom MASTERS, and placed second regionally in First Lego League.</p>
+            </div>
+          </article>
+
+          <article class="resume-entry">
+            <div class="resume-date">2015-2025</div>
+            <div>
+              <h3><a href="https://www.linkedin.com/company/greene-scholars/" target="_blank" rel="noopener">Greene Scholars Program</a></h3>
+              <p>Completed annual culturally relevant STEM enrichment and earned multiple science fair grand prizes and first-place awards.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="resume-section" id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Technical skills</h2>
+          <div class="skill-groups">
+            <section class="skill-group">
+              <h3>Proficient</h3>
+              <p>JavaScript, Java, C++, HTML, C</p>
+            </section>
+            <section class="skill-group">
+              <h3>Familiar</h3>
+              <p>Firebase, Python, Ruby, Shell</p>
+            </section>
+          </div>
+        </section>
       </div>
     </div>
+  </main>
 
-    <div class="chips" aria-label="Resume sections">
-      <a href="#education" data-resume-link>Education</a>
-      <a href="#projects" data-resume-link>Projects</a>
-      <a href="#experience" data-resume-link>Experience</a>
-      <a href="#employment" data-resume-link>Employment</a>
-      <a href="#skills" data-resume-link>Technical Skills</a>
-      <a href="#recognition" data-resume-link>Recognition</a>
+  <footer class="site-footer site-footer-compact">
+    <div class="container footer-compact">
+      <a class="site-name" href="../index.html">Jonathan Thomas</a>
+      <nav class="footer-links" aria-label="Social and document links">
+        <a href="mailto:j2ampn@stanford.edu">Email</a>
+        <a href="https://github.com/jsonjj" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jonathan-thomas-485b0820a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="../assets/Jonathan_Thomas_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      </nav>
+      <span class="footer-copyright">© 2026</span>
     </div>
+  </footer>
 
-    <div class="resume-one">
-      <div>
-        <div class="resume-pane item active" data-section="education">
-          <div class="kicker">Education</div>
-          <h3 style="margin:8px 0 10px;">Education</h3>
-          <p class="meta"><strong>Stanford University</strong> <span class="meta">(2025–Present)</span></p>
-          <p class="meta"><strong>B.S. Computer Science</strong> | Expected June 2029 | GPA: 3.83</p>
-          <p class="meta"><strong>Relevant Coursework:</strong> CS106B - Programming Abstractions, CS 103 - Mathematical Foundations of Computing, SYMSYS1 - Minds and Machines, MATH21 - Calculus</p>
-          <hr style="border:0;border-top:1px solid rgba(255,255,255,0.12);margin:14px 0;">
-          <p class="meta"><strong>Santa Clara High School</strong> <span class="meta">(2021–2025)</span></p>
-          <p class="meta">Santa Clara, CA</p>
-          <p class="meta"><strong>Seal of Biliteracy Achievement:</strong> Spanish | GPA: 3.84 (Weighted: 4.35)</p>
-        </div>
-
-        <div class="resume-pane item" data-section="projects">
-          <div class="kicker">Projects</div>
-          <h3 style="margin:8px 0 10px;">Projects</h3>
-
-          <div class="grid" style="gap:12px;">
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="proj-clue" href="#" target="_blank" rel="noopener">Clue Game (2023)</a></h3>
-              <p class="meta">Developed a solver for the board game Clue that tracks revealed cards, eliminates possibilities, and accelerates deduction of the winning combination, with a prototype online version supporting multiplayer gameplay through a local server.</p>
-              <p class="meta"><strong>Languages Used:</strong> JavaScript, HTML, Shell</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="proj-foosball" href="#" target="_blank" rel="noopener">Foosball Robot (2023)</a></h3>
-              <p class="meta">Built a foosball-playing robot capable of controlling one side of the table, enabling player-versus-computer matches by using motors and a Raspberry Pi to track inputs and move players.</p>
-              <p class="meta"><strong>Languages Used:</strong> JavaScript, HTML, Shell</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="proj-oneNight" href="#" target="_blank" rel="noopener">One Night (2023)</a></h3>
-              <p class="meta">Created an online multiplayer adaptation of One Night Ultimate Werewolf, a social deduction game where players assume secret roles and work to uncover hidden werewolves through discussion and strategy. The project was never fully completed due to challenges with asynchronous device behavior and maintaining consistent game state across players.</p>
-              <p class="meta"><strong>Languages Used:</strong> JavaScript, HTML, CSS</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="proj-styleMatrix" href="#" target="_blank" rel="noopener">Style Matrix Literary Synthesizer (2023)</a></h3>
-              <p class="meta">Developed a Node.js program that synthesizes essays by analyzing the top five pieces on a topic, incorporating both content and rhetorical analysis to generate refined, multi-paragraph outputs.</p>
-              <p class="meta"><strong>Languages Used:</strong> JavaScript</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="proj-paas" href="#" target="_blank" rel="noopener">Predictive Analytics for Academic Success (PAAS) (2024)</a></h3>
-              <p class="meta">Designed a predictive analytics tool that analyzes student grade and attendance data to detect early signs of academic decline, helping identify risks like senioritis so teachers and parents can intervene proactively.</p>
-              <p class="meta"><strong>Languages Used:</strong> JavaScript, HTML</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="resume-pane item" data-section="experience">
-          <div class="kicker">Experience</div>
-          <h3 style="margin:8px 0 10px;">Experience</h3>
-
-          <div class="grid" style="gap:12px;">
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="exp-nylf" href="#" target="_blank" rel="noopener">NYLF Engineering</a> <span class="meta">(Summer 2024)</span></h3>
-              <p class="meta">Over eight days, students explore engineering principles, design thinking, and UN Sustainable Development Goals while discovering diverse engineering fields with peers.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="exp-cnix" href="#" target="_blank" rel="noopener">Stanford Clinical Neuroscience Immersion Experience (CNI-X)</a> <span class="meta">(Summer 2023)</span></h3>
-              <p class="meta">Stanford University</p>
-              <p class="meta">Explored current neuroscience and brain-related research being conducted by Stanford faculty in the Psychiatry and Behavioral Sciences department.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;">Amazon Open Innovation, Amazon Lab 126 <span class="meta">(Summer 2022)</span></h3>
-              <p class="meta">Collaborated with Amazon engineers to aid in Amazon’s development of products and developed unique product ideas.</p>
-              <p class="meta"><em>Link: N/A</em></p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="exp-logic" href="#" target="_blank" rel="noopener">Logic For All - Stanford Introduction to Logic</a> <span class="meta">(Summer 2021)</span></h3>
-              <p class="meta">One of 24 students nationwide to virtually participate in a camp designed by the Stanford Computer Science professor who literally wrote the book on Logic.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;">Treasurer of Computer Science Club <span class="meta">(2021–25)</span></h3>
-              <p class="meta">As the treasurer of the Computer Science Club at my high school, I manage financial transactions, ensuring accurate collection, organization, and record-keeping of funds. Additionally, I lead fundraising initiatives and coordinate a variety of events.</p>
-              <p class="meta"><em>Link: N/A</em></p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="exp-49ers" href="#" target="_blank" rel="noopener">49ers STEM Leadership Institute</a> <span class="meta">(2019–25)</span></h3>
-              <p class="meta">Selected as one of 60 students district-wide to commit 300+ hours per year of program learning time per year and taking advanced math, science and research classes.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;">Sunnyvale Alliance Competitive Soccer Club <span class="meta">(2017–25)</span></h3>
-              <p class="meta">Cal North Competitive Soccer League Champions (2021)</p>
-              <p class="meta"><em>Link: N/A</em></p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="exp-greene" href="#" target="_blank" rel="noopener">Greene Scholars Program</a> <span class="meta">(2015–25)</span></h3>
-              <p class="meta">STEM enrichment program for youth of African ancestry.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="exp-cs50" href="#" target="_blank" rel="noopener">Harvard CS-50</a> <span class="meta">(2014)</span></h3>
-              <p class="meta">Harvard University's introduction to the intellectual enterprises of computer science and the art of programming.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;">Church Volunteer Work <span class="meta">(2011–Present)</span></h3>
-              <p class="meta">Engaging in annual community service initiatives where we collaborate with local schools and organizations to address various issues.</p>
-              <p class="meta"><em>Link: N/A</em></p>
-            </div>
-          </div>
-        </div>
-
-        <div class="resume-pane item" data-section="employment">
-          <div class="kicker">Employment</div>
-          <h3 style="margin:8px 0 10px;">Employment</h3>
-
-          <div class="grid" style="gap:12px;">
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="emp-alpha" href="#" target="_blank" rel="noopener">Alpha AI Engineering</a> <span class="meta">(Summer 2026)</span></h3>
-              <p class="meta"><strong>Incoming Software Engineering Intern</strong></p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="emp-scf" href="#" target="_blank" rel="noopener">Stanford Computer Forum</a> <span class="meta">(2025–Present)</span></h3>
-              <p class="meta"><strong>Student Ambassador</strong></p>
-              <p class="meta">As a Stanford Computer Forum Student Ambassador, I assist leading technology companies in organizing and executing on-campus events.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="emp-bayclubs" href="#" target="_blank" rel="noopener">The Bay Clubs Company, LLC</a> <span class="meta">(Summer 2025)</span></h3>
-              <p class="meta"><strong>Summer Camp Counselor</strong></p>
-              <p class="meta">As a Summer Camp Counselor, I led and supervised groups of children through a variety of daily activities, fostering a safe, engaging, and inclusive environment.</p>
-            </div>
-
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 8px;"><a id="emp-ussoccer" href="#" target="_blank" rel="noopener">U.S. Soccer Referee Federation</a> <span class="meta">(2022–2025)</span></h3>
-              <p class="meta"><strong>Soccer Referee</strong></p>
-              <p class="meta">As a soccer referee, I ensure fair play and safety by strictly enforcing the rules, managing player behavior, and communicating effectively with both players and coaches.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="resume-pane item" data-section="skills">
-          <div class="kicker">Technical Skills</div>
-          <h3 style="margin:8px 0 10px;">Technical Skills</h3>
-          <div class="grid two">
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 6px;">Proficient</h3>
-              <p class="meta">JavaScript, Java, C++, HTML</p>
-            </div>
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 6px;">Familiar</h3>
-              <p class="meta">Python, Ruby, Shell</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="resume-pane item" data-section="recognition">
-          <div class="kicker">Recognition</div>
-          <h3 style="margin:8px 0 10px;">Recognition</h3>
-          <div class="grid" style="gap:12px;">
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 6px;">College Board National Recognition Program</h3>
-              <p class="meta">African American Recognition Award (2023)</p>
-            </div>
-            <div class="item" style="padding:14px;">
-              <h3 style="margin:0 0 6px;">AP Scholar with Distinction</h3>
-              <p class="meta">2023, 2024</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <aside class="side-nav" aria-label="Resume sections">
-        <h4>Sections</h4>
-        <a href="#education" data-resume-link><span>Education</span><span class="dot2"></span></a>
-        <a href="#projects" data-resume-link><span>Projects</span><span class="dot2"></span></a>
-        <a href="#experience" data-resume-link><span>Experience</span><span class="dot2"></span></a>
-        <a href="#employment" data-resume-link><span>Employment</span><span class="dot2"></span></a>
-        <a href="#skills" data-resume-link><span>Technical Skills</span><span class="dot2"></span></a>
-        <a href="#recognition" data-resume-link><span>Recognition</span><span class="dot2"></span></a>
-      </aside>
-    </div>
-  </div>
-</main>
-
-<div class="back-to-top" aria-label="Back to top">
-  <button class="btn" id="backToTopBtn" type="button">Back to top ↑</button>
-</div>
-
-<script src="../assets/site.js"></script>
+  <script src="../assets/site.js"></script>
 </body>
 </html>

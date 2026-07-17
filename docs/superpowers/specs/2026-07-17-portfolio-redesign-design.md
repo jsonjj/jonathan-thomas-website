@@ -75,8 +75,8 @@ The browser's color-scheme preference selects the mode. Individual sections do n
 
 ### Typography
 
-- Display and body: self-hosted Manrope.
-- Technical metadata: self-hosted IBM Plex Mono.
+- Display and body: Avenir Next with modern system-sans fallbacks.
+- Technical metadata: the platform's native monospace stack.
 - Headlines rely on weight, width, and tight spacing instead of extreme size.
 - Body copy stays conversational and specific.
 - Utility type is reserved for technology labels, dates, and compact metadata. It is not used as decorative section numbering.
@@ -250,7 +250,7 @@ The site does not use parallax, scroll hijacking, infinite marquees, custom curs
 The implementation remains framework-free:
 
 - HTML owns document structure and page-specific content.
-- A shared CSS file owns tokens, layout primitives, typography, responsiveness, focus states, and motion preferences.
+- A shared CSS file owns tokens, system typography, layout primitives, responsiveness, focus states, and motion preferences.
 - A small shared JavaScript file owns external-link constants, active navigation, the mobile menu, and optional reveal enhancements.
 - External links remain real `href` values in markup wherever possible so they work before JavaScript loads.
 - No runtime dependency or build system is introduced unless required to prepare static assets during development.

@@ -1,46 +1,83 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About — Jonathan Thomas</title>
-  <link rel="stylesheet" href="assets/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Jonathan Thomas</title>
+  <meta name="description" content="Learn how Jonathan Thomas approaches computer science, learning technology, logic, robotics, and community-centered problem solving.">
+  <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html" aria-label="Home">
-      <span class="dot"></span>
-      <span>Jonathan Thomas</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a data-path="/" href="index.html">Home</a>
-      <a data-path="/about" href="about.html">About</a>
-      <a data-path="/resume" href="resume/index.html">Resume</a>
-      <a data-path="/contact" href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main class="page">
-  <div class="container">
-    <h2>About</h2>
-    <div class="card">
-      <p class="lead" style="white-space: pre-wrap;">I spent many of my days creating abstract Lego structures as a child... I loved the challenge that assembling such blocky representations could offer to whatever limited ideas rested in my inquisitive mind. This enjoyment stayed with me, treating each new challenge and experience as a new piece to add to my lifelong Lego mosaic, a creation that tells my story: my interests, my background, my fears.
-
-In the realm of technology, learning to code was more than acquiring a new skill, it was discovering a medium where my ideas could become reality and where I could turn my designs into functional code that solves real problems. Throughout my life, I have been riddled with challenges as a member of the increasing representation of Black and Brown people in this country. Yet, each obstacle became another Lego piece added to my creation, building my resilience and adaptability. My experiences have led me to...
-
-Looking ahead, I am eager to explore how emerging technologies can be used to solve real-world problems, especially in underrepresented communities like my own. There is no single biggest problem, but with the current state of the world, the divisions between people are a major issue. By working together and removing these barriers, we can effectively address and solve the world's issues. Collaboration is key to creating a more united and resilient society.
-</p>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="site-name" href="index.html">Jonathan Thomas</a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a aria-current="page" href="about.html">About</a>
+        <a href="resume/index.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
-  </div>
-</main>
+  </header>
 
-<div class="back-to-top" aria-label="Back to top">
-  <button class="btn" id="backToTopBtn" type="button">Back to top ↑</button>
-</div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-title">
+        <h1>A little about me.</h1>
+        <p>I am a Stanford student, a builder, and a soccer fan.</p>
+      </div>
+    </section>
 
-<script src="assets/site.js"></script>
+    <section class="section" aria-label="Personal story">
+      <div class="container about-layout">
+        <figure class="about-visual" data-reveal>
+          <img src="assets/images/about-building.webp" width="1200" height="900" alt="Abstract stacked forms representing ideas built over time">
+        </figure>
+
+        <div class="about-story">
+          <section class="story-block" data-reveal>
+            <h2>I have always liked making things.</h2>
+            <p>I spent a lot of time building with Lego as a kid. I still like starting with loose pieces and figuring out what they can become.</p>
+          </section>
+
+          <section class="story-block" data-reveal>
+            <h2>Coding became another creative outlet.</h2>
+            <p>It lets me turn an idea into something people can try, whether that is a logic game, a learning tool, or an experiment with AI.</p>
+          </section>
+
+          <section class="story-block" data-reveal>
+            <h2>Soccer keeps me balanced.</h2>
+            <p>I have played, refereed, and helped younger kids enjoy the game. The STEM communities I grew up in also taught me how much it matters to learn alongside other people.</p>
+            <ul class="interest-list" aria-label="Current interests">
+              <li>Learning technology</li>
+              <li>Small language models</li>
+              <li>Interactive systems</li>
+              <li>Robotics</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer-compact">
+    <div class="container footer-compact">
+      <a class="site-name" href="index.html">Jonathan Thomas</a>
+      <nav class="footer-links" aria-label="Social and document links">
+        <a href="mailto:j2ampn@stanford.edu">Email</a>
+        <a href="https://github.com/jsonjj" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jonathan-thomas-485b0820a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/Jonathan_Thomas_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      </nav>
+      <span class="footer-copyright">© 2026</span>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
 </body>
 </html>
