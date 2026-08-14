@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jsonjj.github.io/jonathan-thomas-website/sitemap.xml

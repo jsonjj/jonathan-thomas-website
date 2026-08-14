@@ -630,7 +630,7 @@ Use the same image, image-dimension, type, and card tags on the other pages. Use
 Render and inspect:
 
 ~~~bash
-magick -background none assets/images/social-preview.svg assets/images/social-preview.png
+rsvg-convert -w 1200 -h 630 assets/images/social-preview.svg -o assets/images/social-preview.png
 identify -format "%wx%h\n" assets/images/social-preview.png
 ~~~
 
