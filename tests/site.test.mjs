@@ -12,7 +12,7 @@ const resume17Sha256 = "a041d8b2d1d8d63c9f3cf7f17d8c26313ec635ae7120774370de0b2b
 const oldSocialPreviewSha256 = "9749dd7bc1193b58eef879a8332a4136da2873913547fb05da855f157e3b9b7d";
 const socialImageAlt = "Jonathan Thomas. I build adaptive learning products. Stanford CS student working across full-stack systems, applied AI, and interactive education.";
 const descriptionsByPage = new Map([
-  ["index.html", "Stanford CS student Jonathan Thomas builds shipped adaptive learning products across full-stack systems, applied AI, and interactive education."],
+  ["index.html", "Stanford CS student Jonathan Thomas builds and ships adaptive learning products across full-stack systems, applied AI, and interactive education."],
   ["about.html", "Learn how Jonathan Thomas approaches making, coding, collaborative STEM communities, and soccer."],
   ["resume/index.html", "Jonathan Thomas's Stanford education, Alpha AI Engineering work, independent products, activities, and technical skills."],
   ["contact.html", "Email Jonathan Thomas or find his GitHub, LinkedIn, and current resume PDF."],
@@ -147,6 +147,7 @@ test("homepage hero uses the approved recruiter-first positioning", async () => 
   assert.match(hero, /Stanford CS student working across full-stack systems, applied machine learning, and interactive education\./);
   assertUniqueAnchor(hero, "#alpha-work", "View Alpha work");
   assertUniqueAnchor(hero, "assets/Jonathan_Thomas_Resume.pdf", "Resume PDF");
+  assert.match(hero, /class="hero-media"[^>]*role="group"[^>]*aria-label="Selected learning products"/);
   assert.doesNotMatch(html, /hero-systems\.webp/);
 });
 
@@ -294,11 +295,13 @@ test("web resume preserves separate activities and program commitments", async (
 test("web resume preserves additional employment and referee credentials", async () => {
   const html = await read("resume/index.html");
   const additional = region(html, "additional", "skills");
-  const bayClubs = betweenText(additional, "The Bay Clubs Company, LLC", "U.S. Soccer Federation");
+  const bayClubs = betweenText(additional, "Summer 2025", "2022-present");
   assert.match(bayClubs, /Summer 2025/);
+  assert.match(bayClubs, /The Bay Clubs Company, LLC/);
   assert.match(bayClubs, /Summer Camp Counselor/);
 
-  const referee = betweenText(additional, "U.S. Soccer Federation");
+  const referee = betweenText(additional, "2022-present");
+  assert.match(referee, /U\.S\. Soccer Federation/);
   assert.match(referee, /Certified Soccer Referee/);
   assert.match(referee, /2022-present/i);
 });
@@ -360,8 +363,8 @@ test("authentic project media uses exact sources, dimensions, and loading behavi
   assertImage(hero, {
     src: "assets/images/mcat-mastery.webp",
     width: 1440,
-    height: 1000,
-    alt: "MCAT Mastery starting-check screen with curriculum navigation and a multiple-choice vector question",
+    height: 900,
+    alt: "MCAT Mastery public landing page with adaptive daily planning, spaced-repetition recall, CARS practice, and progress tracking",
     priority: true,
   });
   assertImage(hero, {
@@ -374,8 +377,8 @@ test("authentic project media uses exact sources, dimensions, and loading behavi
   assertImage(region(home, "mcat-mastery", "diagnostic-distractor-slm"), {
     src: "assets/images/mcat-mastery.webp",
     width: 1440,
-    height: 1000,
-    alt: "MCAT Mastery starting-check screen with curriculum navigation and a multiple-choice vector question",
+    height: 900,
+    alt: "MCAT Mastery public landing page with adaptive daily planning, spaced-repetition recall, CARS practice, and progress tracking",
     lazy: true,
   });
   assertImage(region(home, "diagnostic-distractor-slm", "logic-locker"), {
@@ -389,7 +392,7 @@ test("authentic project media uses exact sources, dimensions, and loading behavi
     src: "assets/images/logic-locker.webp",
     width: 1440,
     height: 900,
-    alt: "Logic Locker 3D prison hub with the player, sector doors, and mission controls",
+    alt: "Logic Locker Sector 1 pre-check asking players to distinguish a fact from a guess over a 3D prison room",
     lazy: true,
   });
 
@@ -402,7 +405,7 @@ test("authentic project media uses exact sources, dimensions, and loading behavi
     src: "assets/images/design-your-wellness.webp",
     width: 720,
     height: 1558,
-    alt: "Design Your Wellness Today dashboard showing daily wellness tracking categories",
+    alt: "Design Your Wellness Log screen with meal, weight, blood pressure, sleep, and activity options",
     lazy: true,
   });
 
@@ -484,7 +487,7 @@ test("every page uses its exact unique description and sharing alt", async () =>
 test("homepage metadata states the complete current positioning", async () => {
   const html = await read("index.html");
   const description = metaContent(html, "name", "description");
-  for (const phrase of ["adaptive learning", "applied AI", "full-stack", "shipped", "products"]) {
+  for (const phrase of ["adaptive learning", "applied AI", "full-stack", "ships", "products"]) {
     assert.match(description, new RegExp(phrase, "i"));
   }
 });
@@ -607,6 +610,7 @@ test("all new-tab links use noopener", async () => {
 test("the Alpha employer link labels its destination", async () => {
   const html = await read("resume/index.html");
   const alpha = region(html, "alpha-experience", "forum-experience");
-  assert.match(alpha, /<h3>\s*Artificial Intelligence Engineering Intern\s*<\/h3>/);
+  assert.match(alpha, /<h3>\s*<a href="https:\/\/alphaaiengineering\.com\/"[^>]*>Alpha AI Engineering<\/a>\s*<\/h3>/);
+  assert.match(alpha, /<p><strong>Artificial Intelligence Engineering Intern<\/strong><\/p>/);
   assertUniqueAnchor(alpha, "https://alphaaiengineering.com/", "Alpha AI Engineering");
 });
