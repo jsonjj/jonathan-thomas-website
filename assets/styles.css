@@ -1415,3 +1415,10 @@ html[data-enhanced="true"] [data-reveal][data-visible="true"] {
     break-inside: avoid;
   }
 }
+
+.portfolio-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem clamp(2rem,5vw,5rem);margin:2rem 0 4rem}
+.portfolio-work {border-top:1px solid var(--line);padding-top:1.5rem;scroll-margin-top:6rem}
+.portfolio-work h3 {font-size:clamp(1.65rem,2.6vw,2.65rem);line-height:1.1;letter-spacing:-.035em;margin:.8rem 0 1rem;overflow-wrap:anywhere}
+.portfolio-work p:not(.project-meta,.tech-list) {line-height:1.6;margin:.75rem 0;color:var(--text)}
+.portfolio-work .tech-list {margin:1rem 0;color:var(--muted)}
+@media(max-width:780px){.portfolio-grid{grid-template-columns:1fr;gap:2rem}}

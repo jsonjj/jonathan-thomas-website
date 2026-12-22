@@ -70,8 +70,9 @@
             <div class="resume-date">2025-present</div>
             <div>
               <h3>Stanford University</h3>
-              <p><strong>B.S. Computer Science</strong> / Expected June 2029 / GPA: 3.99</p>
-              <p>Relevant coursework: Programming Abstractions (CS106B), Mathematical Foundations of Computing (CS103), Computer Organization and Systems (CS107).</p>
+              <p><strong>B.S. Computer Science</strong> / Expected June 2029 / GPA: 3.73/4.00</p>
+              <p>Minor: Symbolic Systems (Natural Language Processing)</p>
+              <p>Relevant coursework: Programming Abstractions (CS106B), Mathematical Foundations of Computing (CS103), Computer Organization and Systems (CS107), Introduction to Probability for Computer Scientists (CS109).</p>
             </div>
           </article>
         </section>
@@ -86,32 +87,40 @@
               <p><strong>Artificial Intelligence Engineering Intern</strong></p>
               <ul class="resume-bullets">
                 <li>Selected for an intensive eight-week program for Stanford, MIT, and UT Austin students building education products with AI. Led a three-person team to design and launch MCAT Mastery while independently developing Diagnostic Distractor SLM and Logic Locker.</li>
-                <li><strong>MCAT Mastery:</strong> Led a three-person team to design, build, and launch an adaptive MCAT prep platform on serverless AWS. Implemented a Bayesian engine that rebuilds each student's daily plan and modeled an approximately 200-hour path to the platform's mastery threshold, about 38% fewer estimated study hours than the 325+ hour benchmark from major prep providers. <span class="resume-tech">(React, TypeScript, AWS Lambda, PostgreSQL)</span></li>
-                <li><strong>Diagnostic Distractor SLM:</strong> Independently fine-tuned and evaluated Qwen3-4B with QLoRA and Unsloth to generate misconception-linked middle-school math distractors, improving judged numeric consistency from around 0% to 60.4% on a frozen 140-question holdout. Published the v7.1 adapter on Hugging Face and integrated the verified learning workflow into an original Unity game prototype. <span class="resume-tech">(Qwen3-4B, QLoRA/Unsloth, Hugging Face)</span></li>
+                <li><strong>MCAT Mastery:</strong> Led a three-person team to design, build, and launch an adaptive MCAT prep platform on serverless AWS. Implemented a Bayesian engine that rebuilds each student's daily plan and modeled an approximately 200-hour path to the platform's mastery threshold, about 38% fewer estimated study hours than the 325+ hour benchmark from major prep providers. Our cohort voted MCAT Mastery best project. <span class="resume-tech">(React, TypeScript, AWS Lambda, PostgreSQL)</span></li>
+                <li><strong>Diagnostic Distractor SLM:</strong> Independently fine-tuned and evaluated Qwen3-4B with QLoRA and Unsloth to generate misconception-linked middle-school math distractors, improving judged numeric consistency from around 0% to 60.4% on a frozen 140-question holdout. The model generated distinct misconceptions in 94.3% of cases and returned the requested number of distractors in 98.6%. Published the v7.1 adapter on Hugging Face and integrated the verified learning workflow into an original Unity game prototype. <span class="resume-tech">(Qwen3-4B, QLoRA/Unsloth, Hugging Face)</span></li>
                 <li><strong>Logic Locker:</strong> Independently designed and built a React, TypeScript, and Three.js 3D prison-break game that teaches middle-school deductive reasoning across seven hand-authored sectors. Engineered an adaptive mastery loop with retrieval practice, skill interleaving, spaced audits, and prerequisite rerouting, plus OpenAI personalization and Firebase multiplayer for 2-6 players. <span class="resume-tech">(React, Three.js, TypeScript, Firebase)</span></li>
               </ul>
             </div>
           </article>
 
+          <article class="resume-entry"><div class="resume-date">2026-present</div><div><h3>Stanford SPANLANG 12SL</h3><p><strong>Teaching Assistant</strong></p><p>Lead Spanish-language instruction for native speakers at East Palo Alto Academy and coordinate Stanford student volunteers for discussions on identity and cultural representation.</p></div></article>
           <article class="resume-entry" id="forum-experience">
             <div class="resume-date">2025-present</div>
             <div>
               <h3><a href="https://forum.stanford.edu/" target="_blank" rel="noopener">Stanford Computer Forum</a></h3>
               <p><strong>Student Ambassador</strong></p>
-              <p>Coordinated logistics for nearly 30 recruiting events, partnering with technology-company representatives to connect Stanford students with employers.</p>
+              <p>Coordinated logistics for technology recruiting events, partnering with technology-company representatives to connect Stanford students with employers.</p>
             </div>
           </article>
         </section>
 
         <section class="resume-section" id="projects" aria-labelledby="projects-title">
-          <h2 id="projects-title">Independent projects</h2>
+          <h2 id="projects-title">Engineering projects</h2>
+<article class="resume-entry"><div class="resume-date">2026-present</div><div><h3><a href="../index.html#course-correct">Course Correct</a></h3><p><strong>Adaptive learning</strong></p><p>I co-develop Course Correct (MMeow), a platform that loads new subjects through independently versioned Domain Packs. Six engines track mastery, analyze mistakes, plan study sessions, run diagnostics, calibrate assessments and monitor progress. I helped integrate HTTP APIs and persistent storage across clients. The project includes 26 integration test specifications covering sessions, saved content and isolation between curricula. <span class="resume-tech">(Hey / React / TypeScript / SQLite)</span></p></div></article>
+<article class="resume-entry"><div class="resume-date">2026-present</div><div><h3><a href="../index.html#mcat-domain-pack">MCAT Domain Pack</a></h3><p><strong>Curriculum engineering</strong></p><p>This curriculum for Course Correct connects 20,000+ assessment items to 1,719 learning objectives. It includes 1,957 prerequisite relationships, 32 targeted simulations and two full-length practice exams. I designed multiple review passes to flag scientific inconsistencies and broken content links. Cagents coordinates parallel reviews and tracks fixes across reproducible builds. <span class="resume-tech">(Python / JSON / Git / Git LFS)</span></p></div></article>
+<article class="resume-entry"><div class="resume-date">2026-present</div><div><h3><a href="../index.html#cagents">Cagents</a></h3><p><strong>Multi-agent systems</strong></p><p>I co-develop a platform for scheduling tasks, exchanging messages and monitoring agents in real time across web, macOS and iOS. Git-backed workspaces preserve project history. I worked on regression tests for message routing, draft persistence, state recovery and storage migration. <span class="resume-tech">(Hey / Git / Bash)</span></p></div></article>
+<article class="resume-entry"><div class="resume-date">2026-present</div><div><h3><a href="../index.html#local-ai">Local AI Infrastructure</a></h3><p><strong>Language models</strong></p><p>I work with my father to train, evaluate and run open-source language models locally on a Mac Studio. We use Cagents to coordinate jobs and explore whether specialized models can help review MCAT questions for scientific accuracy. <span class="resume-tech">(Apple Silicon / Hugging Face / Cagents)</span></p></div></article>
+<article class="resume-entry"><div class="resume-date">2026</div><div><h3><a href="../index.html#who-owns-the-beat">Who Owns the Beat?</a></h3><p><strong>Real-time multiplayer</strong></p><p>Who writes a song, who gets credit and who gets paid? I built a classroom game where teams compose, remix and vote, then compare their contributions with simulated copyright and royalty decisions. Two 60-client simulations finished without disconnects. All 60 automated tests and eight browser scenarios passed. Across 215 snapshots, all 7,193 sampled contrast measurements met the target, with a minimum of 4.96:1. <span class="resume-tech">(TypeScript / React / Node.js / Socket.IO / SQLite / Vitest / Playwright)</span></p></div></article>
+<article class="resume-entry"><div class="resume-date">2026</div><div><h3><a href="../index.html#memory-allocator">Dynamic Memory Allocator</a></h3><p><strong>Systems programming / Stanford CS107</strong></p><p>I implemented heap allocation in C using pointer arithmetic and implicit and explicit free lists. I explored how alignment, block reuse and fragmentation affect the trade-off between memory utilization and allocation throughput. <span class="resume-tech">(C)</span></p></div></article>
+
 
           <article class="resume-entry">
             <div class="resume-date">2026</div>
             <div>
               <h3><a href="https://apps.apple.com/us/app/design-your-wellness/id6796545460" target="_blank" rel="noopener">Design Your Wellness</a></h3>
               <p><strong>Mobile Patient Wellness Tracker</strong></p>
-              <p>Independently designed, built, and launched a React Native patient wellness app in partnership with the Life Design Wellness clinic. Published the app on the Apple App Store for clinic patients to track weight, meals, sleep, activity, blood pressure, medications, and wellness progress. <span class="resume-tech">(React Native, Expo, TypeScript, Supabase, PostgreSQL)</span></p>
+              <p>Independently designed, built, and launched a React Native patient wellness app in partnership with the Life Design Wellness clinic. Published the app on the Apple App Store for clinic patients to track weight, meals, sleep, activity, blood pressure, medications, and wellness progress. Added authentication, row-level security, API rate limits and automated access-control tests. <span class="resume-tech">(React Native, Expo, TypeScript, Supabase, PostgreSQL)</span></p>
             </div>
           </article>
 
@@ -120,7 +129,7 @@
             <div>
               <h3><a href="https://github.com/JayTeeSF/foosball_learner" target="_blank" rel="noopener">Foosball Robot</a></h3>
               <p><strong>Autonomous Competitive Foosball Machine</strong></p>
-              <p>Built an autonomous Raspberry Pi-controlled foosball opponent that tracked the ball through a camera feed and actuated motors to move players during human-versus-computer matches. <span class="resume-tech">(JavaScript, HTML, Shell, Raspberry Pi 4)</span></p>
+              <p>Built an autonomous Raspberry Pi-controlled foosball opponent that tracked the ball through a camera feed and actuated motors to move players during human-versus-computer matches. I tested trajectory prediction across four interception scenarios, including multiple bounces. <span class="resume-tech">(JavaScript, HTML, Shell, Raspberry Pi 4)</span></p>
             </div>
           </article>
         </section>
@@ -129,9 +138,9 @@
           <h2 id="activities-title">Activities and programs</h2>
 
           <article class="resume-entry">
-            <div class="resume-date">Spring 2026</div>
+            <div class="resume-date">2026-present</div>
             <div>
-              <h3><a href="https://stanfordssr.org/" target="_blank" rel="noopener" aria-label="Stanford Student Robotics, Spring 2026">Stanford Student Robotics</a></h3>
+              <h3><a href="https://stanfordssr.org/" target="_blank" rel="noopener" aria-label="Stanford Student Robotics, 2026-present">Stanford Student Robotics</a></h3>
               <p><strong>Combat Robotics</strong></p>
               <p>Designed, prototyped, modeled, and tested battle robots with a small team for intercollegiate competitions.</p>
             </div>
@@ -177,11 +186,11 @@
         <section class="resume-section" id="skills" aria-labelledby="skills-title">
           <h2 id="skills-title">Technical skills</h2>
           <div class="skill-groups">
-            <section class="skill-group"><h3>Languages</h3><p>C, C++, Java, JavaScript, TypeScript, Python, HTML/CSS, SQL, Shell</p></section>
-            <section class="skill-group"><h3>Frameworks</h3><p>React, React Native, Expo, Unity 6, Three.js</p></section>
-            <section class="skill-group"><h3>Cloud/Data</h3><p>AWS Lambda, Supabase, Firebase, PostgreSQL</p></section>
-            <section class="skill-group"><h3>ML/Tools</h3><p>Qwen3-4B, QLoRA, Unsloth, Hugging Face, Git</p></section>
-            <section class="skill-group"><h3>Spoken language</h3><p>Spanish (Seal of Biliteracy)</p></section>
+            <section class="skill-group"><h3>Languages</h3><p>C++, C, JavaScript, Python, Java, HTML/CSS, Bash</p></section>
+<section class="skill-group"><h3>AI/ML &amp; Data</h3><p>Hugging Face, QLoRA, Unsloth, NumPy, pandas</p></section>
+<section class="skill-group"><h3>Platforms &amp; Embedded Systems</h3><p>Supabase, Firebase, Unity, Raspberry Pi, Arduino</p></section>
+<section class="skill-group"><h3>Developer Tools</h3><p>Git, GitHub, Linux/Unix, Make, Valgrind</p></section>
+<section class="skill-group"><h3>Spoken language</h3><p>Spanish (Seal of Biliteracy)</p></section>
           </div>
         </section>
       </div>

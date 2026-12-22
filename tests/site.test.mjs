@@ -8,7 +8,7 @@ import path from "node:path";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (file) => readFile(path.join(root, file), "utf8");
 const pages = ["index.html", "about.html", "contact.html", "resume/index.html"];
-const resume17Sha256 = "a041d8b2d1d8d63c9f3cf7f17d8c26313ec635ae7120774370de0b2bc05e6339";
+const resume28Sha256 = "c37ed137dd2396b5ba0512df1392624d82131b3d1bc1d837c56c52857f3b988b";
 const oldSocialPreviewSha256 = "9749dd7bc1193b58eef879a8332a4136da2873913547fb05da855f157e3b9b7d";
 const socialImageAlt = "Jonathan Thomas. I build adaptive learning products. Stanford CS student working across full-stack systems, applied AI, and interactive education.";
 const descriptionsByPage = new Map([
@@ -205,14 +205,14 @@ test("homepage scopes and orders the independent projects", async () => {
 test("homepage keeps campus experience concise and removes duplicate proof", async () => {
   const html = await read("index.html");
   const experience = region(html, "campus-experience", "personal-coda");
-  for (const fact of [/Stanford Computer Forum/i, /Student Ambassador/i, /2025-present/i, /nearly 30 recruiting events/i, /Stanford Student Robotics/i, /Combat Robotics/i, /Spring 2026/i]) assert.match(experience, fact);
+  for (const fact of [/Stanford Computer Forum/i, /Student Ambassador/i, /2025-present/i, /technology recruiting events/i, /Stanford Student Robotics/i, /Combat Robotics/i, /2026-present/i]) assert.match(experience, fact);
   assert.doesNotMatch(experience, /Alpha AI Engineering/);
   assert.doesNotMatch(html, /achievements-section|A few things I'm proud of/i);
   const coda = region(html, "personal-coda");
   for (const fact of [/building/i, /soccer/i, /learning with other people/i, /Email Jonathan/i]) assert.match(coda, fact);
 });
 
-test("web resume mirrors Resume 17 hierarchy and grouping", async () => {
+test("web resume mirrors Resume 28 hierarchy and grouping", async () => {
   const html = await read("resume/index.html");
   const ids = ["education", "experience", "projects", "activities", "additional", "skills"];
   const positions = ids.map((id) => html.indexOf(`id="${id}"`));
@@ -236,7 +236,7 @@ test("web resume preserves GPA and full relevant-course names with codes", async
   const html = await read("resume/index.html");
   const education = region(html, "education", "experience");
   for (const identity of [/Stanford University/i, /B\.S\. Computer Science/i, /Expected June 2029/i]) assert.match(education, identity);
-  assert.match(education, /GPA:\s*3\.99/);
+  assert.match(education, /GPA:\s*3\.73/);
   for (const course of [
     /Programming Abstractions\s*\(CS106B\)/,
     /Mathematical Foundations of Computing\s*\(CS103\)/,
@@ -263,7 +263,7 @@ test("web resume scopes verified Alpha results and Computer Forum impact", async
   for (const fact of [/Logic Locker:/i, /seven hand-authored sectors/i, /retrieval practice/i, /skill interleaving/i, /spaced audits/i, /prerequisite rerouting/i, /OpenAI personalization/i, /Firebase multiplayer/i, /2-6 players/i]) assert.match(logic, fact);
 
   const forum = region(html, "forum-experience", "projects");
-  for (const fact of [/Stanford Computer Forum/i, /Student Ambassador/i, /nearly 30 recruiting events/i]) assert.match(forum, fact);
+  for (const fact of [/Stanford Computer Forum/i, /Student Ambassador/i, /technology recruiting events/i]) assert.match(forum, fact);
 });
 
 test("web resume scopes both independent project records", async () => {
@@ -283,7 +283,7 @@ test("web resume preserves separate activities and program commitments", async (
   const html = await read("resume/index.html");
   const activities = region(html, "activities", "additional");
   const robotics = betweenText(activities, "Stanford Student Robotics", "49ers STEM Leadership Institute");
-  for (const fact of [/Combat Robotics/i, /Spring 2026/i, /designed/i, /prototyped/i, /modeled/i, /tested battle robots/i]) assert.match(robotics, fact);
+  for (const fact of [/Combat Robotics/i, /2026-present/i, /designed/i, /prototyped/i, /modeled/i, /tested battle robots/i]) assert.match(robotics, fact);
 
   const institute = betweenText(activities, "49ers STEM Leadership Institute", "Greene Scholars Program");
   assert.match(institute, /300\+ hours annually/i);
@@ -309,12 +309,12 @@ test("web resume preserves additional employment and referee credentials", async
 test("web resume keeps categorical skills and Spanish", async () => {
   const html = await read("resume/index.html");
   const skills = region(html, "skills");
-  for (const category of ["Languages", "Frameworks", "Cloud/Data", "ML/Tools", "Spoken language"]) {
+  for (const category of ["Languages", "AI/ML &amp; Data", "Platforms &amp; Embedded Systems", "Developer Tools", "Spoken language"]) {
     assert.match(skills, new RegExp(`<h3>\\s*${escapeRegex(category)}\\s*<\\/h3>`, "i"));
   }
   assert.match(skills, /Spanish \(Seal of Biliteracy\)/);
-  assert.match(skills, /<h3>\s*Frameworks\s*<\/h3>\s*<p>[^<]*Three\.js/i);
-  assert.match(skills, /<h3>\s*Cloud\/Data\s*<\/h3>\s*<p>[^<]*Firebase/i);
+  assert.match(skills, /<h3>\s*Developer Tools\s*<\/h3>\s*<p>[^<]*Valgrind/i);
+  assert.match(skills, /<h3>\s*Platforms &amp; Embedded Systems\s*<\/h3>\s*<p>[^<]*Firebase/i);
   const resumeHero = betweenText(html, '<section class="container page-hero resume-hero">', "</section>");
   assertUniqueAnchor(resumeHero, "../assets/Jonathan_Thomas_Resume.pdf", "Download resume PDF");
 });
@@ -503,9 +503,9 @@ test("social preview is a changed 1200 by 630 PNG", async () => {
   assert.notEqual(createHash("sha256").update(preview).digest("hex"), oldSocialPreviewSha256);
 });
 
-test("bundled PDF is Resume 17", async () => {
+test("bundled PDF is Resume 28", async () => {
   const bytes = await readFile(path.join(root, "assets/Jonathan_Thomas_Resume.pdf"));
-  assert.equal(createHash("sha256").update(bytes).digest("hex"), resume17Sha256);
+  assert.equal(createHash("sha256").update(bytes).digest("hex"), resume28Sha256);
 });
 
 test("site copy does not contain prohibited dash characters or placeholder links", async () => {
@@ -613,4 +613,12 @@ test("the Alpha employer link labels its destination", async () => {
   assert.match(alpha, /<h3>\s*<a href="https:\/\/alphaaiengineering\.com\/"[^>]*>Alpha AI Engineering<\/a>\s*<\/h3>/);
   assert.match(alpha, /<p><strong>Artificial Intelligence Engineering Intern<\/strong><\/p>/);
   assertUniqueAnchor(alpha, "https://alphaaiengineering.com/", "Alpha AI Engineering");
+});
+
+test("current project anchors and teaching role", async () => {
+ const home = await read("index.html"), cv = await read("resume/index.html");
+ for(const slug of ["course-correct","mcat-domain-pack","cagents","local-ai","who-owns-the-beat","memory-allocator"]){
+ assert.ok(home.includes('id="'+slug+'"')); assert.ok(cv.includes('../index.html#'+slug));}
+ for(const page of [home,cv]) for(const fact of ["SPANLANG 12SL","20,000+","94.3%","98.6%","60-client"]) assert.ok(page.includes(fact),fact);
+ assert.ok(cv.includes("CS109") && cv.includes("Symbolic Systems"));
 });
